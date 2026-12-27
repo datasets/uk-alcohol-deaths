@@ -1,0 +1,926 @@
+{
+  "name": "uk-alcohol-deaths",
+  "title": "Alcohol Deaths in the UK by Nation",
+  "description": "Alcohol kills 27 people a day in the UK, and men at twice the rate of women. Alcohol-specific deaths and death rates since 2001, by nation, English region, age, sex and how deprived an area is.",
+  "keywords": [
+    "alcohol deaths uk",
+    "alcohol related deaths by year",
+    "alcohol deaths scotland",
+    "how many people die from alcohol",
+    "alcohol death rate",
+    "alcohol deaths northern ireland",
+    "liver disease deaths alcohol"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office for National Statistics: Alcohol-specific deaths in the UK",
+      "path": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/alcoholspecificdeathsintheuk"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "maxLagDays": 550,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "nations": {
+          "key": [
+            "area",
+            "year",
+            "sex"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "regions": {
+          "key": [
+            "region",
+            "year",
+            "sex"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "ages": {
+          "key": [
+            "year",
+            "sex",
+            "age"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "deprivation-england": {
+          "key": [
+            "year",
+            "sex",
+            "deprivation_fifth"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "nations",
+      "path": "data/nations.csv",
+      "title": "Alcohol deaths in the UK and its four nations",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area",
+          "year",
+          "sex"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "United Kingdom, England, Wales, Scotland or Northern Ireland."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the death was registered."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "All, Men or Women."
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths registered in the year."
+          },
+          {
+            "name": "rate_per_100000",
+            "type": "number",
+            "description": "Deaths per 100,000 people, adjusted for age. Blank where ONS gives none."
+          },
+          {
+            "name": "rate_low",
+            "type": "number",
+            "description": "Lower end of the 95% confidence interval."
+          },
+          {
+            "name": "rate_high",
+            "type": "number",
+            "description": "Upper end of the 95% confidence interval."
+          }
+        ]
+      }
+    },
+    {
+      "name": "regions",
+      "path": "data/regions.csv",
+      "title": "Alcohol deaths in the regions of England",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region",
+          "year",
+          "sex"
+        ],
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region of England."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the death was registered."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "All, Men or Women."
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths registered in the year."
+          },
+          {
+            "name": "rate_per_100000",
+            "type": "number",
+            "description": "Deaths per 100,000 people, adjusted for age. Blank where ONS gives none."
+          },
+          {
+            "name": "rate_low",
+            "type": "number",
+            "description": "Lower end of the 95% confidence interval."
+          },
+          {
+            "name": "rate_high",
+            "type": "number",
+            "description": "Upper end of the 95% confidence interval."
+          }
+        ]
+      }
+    },
+    {
+      "name": "ages",
+      "path": "data/ages.csv",
+      "title": "Alcohol deaths by age, United Kingdom",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "sex",
+          "age"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the death was registered."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "All, Men or Women."
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "Age group in years."
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths registered in the year."
+          },
+          {
+            "name": "rate_per_100000",
+            "type": "number",
+            "description": "Deaths per 100,000 people of that age. Blank where there were fewer than three deaths."
+          },
+          {
+            "name": "low_reliability",
+            "type": "boolean",
+            "description": "True where the rate rests on fewer than 20 deaths."
+          }
+        ]
+      }
+    },
+    {
+      "name": "deprivation-england",
+      "path": "data/deprivation-england.csv",
+      "title": "Alcohol deaths by how deprived the area is, England",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "sex",
+          "deprivation_fifth"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the death was registered."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Men or Women."
+          },
+          {
+            "name": "deprivation_fifth",
+            "type": "integer",
+            "description": "1 is the most deprived fifth of areas, 5 the least."
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths registered in the year."
+          },
+          {
+            "name": "rate_per_100000",
+            "type": "number",
+            "description": "Deaths per 100,000 people, adjusted for age. Blank where ONS gives none."
+          },
+          {
+            "name": "rate_low",
+            "type": "number",
+            "description": "Lower end of the 95% confidence interval."
+          },
+          {
+            "name": "rate_high",
+            "type": "number",
+            "description": "Upper end of the 95% confidence interval."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "nations",
+      "title": "Northern Ireland has caught up with Scotland on alcohol deaths",
+      "description": "Alcohol-specific deaths per 100,000 people, adjusted for age, 2001 to 2024. Scotland's rate has fallen from a peak of 28.5 in 2006 to 21. Northern Ireland's has risen from 12 to 21, its highest yet. England and Wales are lower, but well up on 2001.",
+      "resources": [
+        "nations"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.sex == 'All' && datum.area != 'United Kingdom' && isValid(datum.rate_per_100000) && datum.rate_per_100000 !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.rate_per_100000)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'England'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2,
+              "color": "#c9ced6"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "area",
+                  "type": "nominal",
+                  "title": "Nation"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Deaths per 100,000",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'Wales'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2,
+              "color": "#c9ced6"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "area",
+                  "type": "nominal",
+                  "title": "Nation"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Deaths per 100,000",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'Northern Ireland'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.6,
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "area",
+                  "type": "nominal",
+                  "title": "Nation"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Deaths per 100,000",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'Scotland'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.8,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "area",
+                  "type": "nominal",
+                  "title": "Nation"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Deaths per 100,000",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'England' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'England'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 4,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'Wales' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'Wales'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 0,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'Northern Ireland' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'N. Ireland'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": -8,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.area == 'Scotland' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'Scotland'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 7,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 2001,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Deaths per 100,000 people",
+                  "tickCount": 6,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    30
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "deprivation",
+      "title": "Men in England's poorest areas die from alcohol at four times the rate of men in the richest",
+      "description": "Alcohol-specific deaths per 100,000 men, adjusted for age, England, 2024. Areas are ranked by official deprivation score and split into fifths. The rate falls at every step, from 36 in the most deprived fifth to 9 in the least. Women show the same pattern, at 15 and 5.",
+      "resources": [
+        "deprivation-england"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 230,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr == datum.last && datum.sex == 'Men'"
+          },
+          {
+            "calculate": "toNumber(datum.rate_per_100000)",
+            "as": "v"
+          },
+          {
+            "calculate": "toNumber(datum.deprivation_fifth)",
+            "as": "fifth"
+          },
+          {
+            "calculate": "['Poorest fifth','Second','Middle','Fourth','Richest fifth'][datum.fifth - 1]",
+            "as": "lab"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "lab",
+                "type": "nominal",
+                "sort": {
+                  "field": "fifth",
+                  "op": "min",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 150,
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    42
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.fifth == 1",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "type": "nominal",
+                  "title": "Areas"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Deaths per 100,000 men",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "lab",
+                "type": "nominal",
+                "sort": {
+                  "field": "fifth",
+                  "op": "min",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 150,
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    42
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ".0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+area,year,sex,deaths,rate_per_100000,rate_low,rate_high
+United Kingdom,2001,All,5701,10.6,10.3,10.8
+United Kingdom,2001,Men,3878,14.9,14.4,15.3
+United Kingdom,2001,Women,1823,6.6,6.3,6.9
+United Kingdom,2002,All,5915,10.9,10.6,11.2
+United Kingdom,2002,Men,4037,15.4,15,15.9
+United Kingdom,2002,Women,1878,6.7,6.4,7
+United Kingdom,2003,All,6255,11.4,11.1,11.7
+United Kingdom,2003,Men,4321,16.3,15.8,16.8
+United Kingdom,2003,Women,1934,6.9,6.6,7.2
+United Kingdom,2004,All,6386,11.5,11.3,11.8
+United Kingdom,2004,Men,4314,16.1,15.6,16.6
+United Kingdom,2004,Women,2072,7.3,7,7.6
+United Kingdom,2005,All,6622,11.8,11.6,12.1
+United Kingdom,2005,Men,4520,16.7,16.2,17.2
+United Kingdom,2005,Women,2102,7.3,7,7.6
+United Kingdom,2006,All,6938,12.3,12,12.5
+United Kingdom,2006,Men,4700,17.1,16.6,17.6
+United Kingdom,2006,Women,2238,7.7,7.4,8
+United Kingdom,2007,All,6960,12.2,11.9,12.5
+United Kingdom,2007,Men,4701,17,16.5,17.5
+United Kingdom,2007,Women,2259,7.7,7.4,8
+United Kingdom,2008,All,7347,12.7,12.5,13
+United Kingdom,2008,Men,5007,17.8,17.3,18.3
+United Kingdom,2008,Women,2340,7.9,7.6,8.3
+United Kingdom,2009,All,6910,11.8,11.5,12.1
+United Kingdom,2009,Men,4642,16.3,15.8,16.7
+United Kingdom,2009,Women,2268,7.6,7.3,7.9
+United Kingdom,2010,All,7069,12,11.7,12.2
+United Kingdom,2010,Men,4830,16.8,16.3,17.3
+United Kingdom,2010,Women,2239,7.4,7.1,7.7
+United Kingdom,2011,All,7179,12,11.8,12.3
+United Kingdom,2011,Men,4834,16.7,16.2,17.2
+United Kingdom,2011,Women,2345,7.7,7.4,8
+United Kingdom,2012,All,6669,11.1,10.8,11.3
+United Kingdom,2012,Men,4434,15.2,14.7,15.6
+United Kingdom,2012,Women,2235,7.2,6.9,7.5
+United Kingdom,2013,All,6791,11.2,10.9,11.4
+United Kingdom,2013,Men,4591,15.5,15.1,16
+United Kingdom,2013,Women,2200,7.1,6.8,7.4
+United Kingdom,2014,All,7002,11.4,11.2,11.7
+United Kingdom,2014,Men,4688,15.7,15.3,16.2
+United Kingdom,2014,Women,2314,7.4,7.1,7.7
+United Kingdom,2015,All,7006,11.3,11.1,11.6
+United Kingdom,2015,Men,4642,15.4,15,15.9
+United Kingdom,2015,Women,2364,7.5,7.2,7.8
+United Kingdom,2016,All,7327,11.7,11.4,12
+United Kingdom,2016,Men,4928,16.2,15.8,16.7
+United Kingdom,2016,Women,2399,7.5,7.2,7.8
+United Kingdom,2017,All,7697,12.2,11.9,12.5
+United Kingdom,2017,Men,5133,16.8,16.3,17.2
+United Kingdom,2017,Women,2564,7.9,7.6,8.2
+United Kingdom,2018,All,7551,11.9,11.6,12.2
+United Kingdom,2018,Men,5077,16.4,16,16.9
+United Kingdom,2018,Women,2474,7.6,7.3,7.9
+United Kingdom,2019,All,7565,11.8,11.5,12.1
+United Kingdom,2019,Men,5019,16.1,15.7,16.6
+United Kingdom,2019,Women,2546,7.7,7.4,8
+United Kingdom,2020,All,8974,13.9,13.7,14.2
+United Kingdom,2020,Men,5957,19.1,18.6,19.5
+United Kingdom,2020,Women,3017,9.1,8.8,9.5
+United Kingdom,2021,All,9641,14.9,14.6,15.1
+United Kingdom,2021,Men,6348,20.2,19.7,20.7
+United Kingdom,2021,Women,3293,9.9,9.5,10.2
+United Kingdom,2022,All,10048,16.6,16.2,16.9
+United Kingdom,2022,Men,6571,22.3,21.8,22.8
+United Kingdom,2022,Women,3477,11.1,10.8,11.5
+United Kingdom,2023,All,10473,15.9,15.6,16.2
+United Kingdom,2023,Men,6983,21.9,21.3,22.4
+United Kingdom,2023,Women,3490,10.3,10,10.7
+United Kingdom,2024,All,9809,14.8,14.5,15
+United Kingdom,2024,Men,6480,20.2,19.7,20.7
+United Kingdom,2024,Women,3329,9.7,9.4,10.1
+England,2001,All,4003,8.9,8.6,9.1
+England,2001,Men,2698,12.3,11.9,12.8
+England,2001,Women,1305,5.6,5.3,5.9
+England,2002,All,4115,9.1,8.8,9.3
+England,2002,Men,2784,12.7,12.2,13.2
+England,2002,Women,1331,5.7,5.4,6
+England,2003,All,4424,9.6,9.4,9.9
+England,2003,Men,3050,13.7,13.2,14.1
+England,2003,Women,1374,5.8,5.5,6.1
+England,2004,All,4516,9.8,9.5,10.1
+England,2004,Men,3008,13.4,13,13.9
+England,2004,Women,1508,6.4,6,6.7
+England,2005,All,4717,10.1,9.8,10.4
+England,2005,Men,3224,14.3,13.8,14.8
+England,2005,Women,1493,6.2,5.9,6.5
+England,2006,All,4961,10.5,10.2,10.8
+England,2006,Men,3341,14.6,14.1,15.1
+England,2006,Women,1620,6.7,6.4,7
+England,2007,All,5053,10.6,10.3,10.9
+England,2007,Men,3365,14.5,14,15
+England,2007,Women,1688,6.9,6.6,7.2
+England,2008,All,5345,11.1,10.8,11.4
+England,2008,Men,3633,15.5,15,16
+England,2008,Women,1712,7,6.6,7.3
+England,2009,All,5083,10.4,10.1,10.7
+England,2009,Men,3418,14.3,13.8,14.8
+England,2009,Women,1665,6.7,6.3,7
+England,2010,All,5223,10.6,10.3,10.9
+England,2010,Men,3562,14.8,14.3,15.3
+England,2010,Women,1661,6.6,6.3,6.9
+England,2011,All,5436,10.9,10.6,11.2
+England,2011,Men,3666,15.1,14.6,15.6
+England,2011,Women,1770,7,6.6,7.3
+England,2012,All,5043,10,9.8,10.3
+England,2012,Men,3344,13.7,13.2,14.1
+England,2012,Women,1699,6.6,6.3,6.9
+England,2013,All,5184,10.2,9.9,10.5
+England,2013,Men,3485,14.1,13.6,14.5
+England,2013,Women,1699,6.6,6.2,6.9
+England,2014,All,5386,10.5,10.2,10.8
+England,2014,Men,3583,14.3,13.9,14.8
+England,2014,Women,1803,6.9,6.6,7.2
+England,2015,All,5306,10.3,10,10.5
+England,2015,Men,3510,13.9,13.5,14.4
+England,2015,Women,1796,6.8,6.5,7.1
+England,2016,All,5507,10.5,10.2,10.8
+England,2016,Men,3687,14.4,14,14.9
+England,2016,Women,1820,6.8,6.5,7.1
+England,2017,All,5843,11.1,10.8,11.4
+England,2017,Men,3853,15,14.5,15.5
+England,2017,Women,1990,7.4,7,7.7
+England,2018,All,5698,10.7,10.4,11
+England,2018,Men,3830,14.8,14.3,15.2
+England,2018,Women,1868,6.9,6.6,7.2
+England,2019,All,5820,10.8,10.6,11.1
+England,2019,Men,3904,15,14.5,15.4
+England,2019,Women,1916,7,6.7,7.3
+England,2020,All,6984,13,12.7,13.3
+England,2020,Men,4594,17.5,17,18
+England,2020,Women,2390,8.6,8.3,9
+England,2021,All,7558,13.9,13.6,14.2
+England,2021,Men,4949,18.7,18.2,19.2
+England,2021,Women,2609,9.3,9,9.7
+England,2022,All,7912,14.5,14.1,14.8
+England,2022,Men,5184,19.5,19,20
+England,2022,Women,2728,9.7,9.3,10.1
+England,2023,All,8276,15,14.7,15.3
+England,2023,Men,5520,20.6,20,21.1
+England,2023,Women,2756,9.7,9.4,10.1
+England,2024,All,7673,13.8,13.4,14.1
+England,2024,Men,5056,18.7,18.2,19.2
+England,2024,Women,2617,9.1,8.8,9.5
+Wales,2001,All,277,10.1,8.9,11.3
+Wales,2001,Men,181,13.6,11.6,15.5
+Wales,2001,Women,96,6.8,5.5,8.3
+Wales,2002,All,262,9.5,8.3,10.6
+Wales,2002,Men,173,13,11.1,15
+Wales,2002,Women,89,6.2,5,7.6
+Wales,2003,All,286,10.3,9.1,11.5
+Wales,2003,Men,193,14.6,12.5,16.6
+Wales,2003,Women,93,6.4,5.2,7.9
+Wales,2004,All,319,11.3,10.1,12.6
+Wales,2004,Men,204,14.9,12.9,17
+Wales,2004,Women,115,7.8,6.4,9.3
+Wales,2005,All,321,11.2,9.9,12.4
+Wales,2005,Men,207,14.9,12.9,17
+Wales,2005,Women,114,7.7,6.3,9.2
+Wales,2006,All,340,11.8,10.6,13.1
+Wales,2006,Men,218,15.5,13.5,17.6
+Wales,2006,Women,122,8.3,6.8,9.7
+Wales,2007,All,373,12.8,11.5,14.1
+Wales,2007,Men,255,18,15.8,20.2
+Wales,2007,Women,118,7.9,6.5,9.4
+Wales,2008,All,426,14.6,13.2,16
+Wales,2008,Men,278,19.6,17.3,21.9
+Wales,2008,Women,148,9.9,8.3,11.5
+Wales,2009,All,383,12.9,11.6,14.2
+Wales,2009,Men,262,18.2,16,20.5
+Wales,2009,Women,121,7.9,6.5,9.4
+Wales,2010,All,391,13.1,11.8,14.5
+Wales,2010,Men,254,17.5,15.4,19.7
+Wales,2010,Women,137,9,7.5,10.5
+Wales,2011,All,372,12.4,11.1,13.6
+Wales,2011,Men,243,16.7,14.6,18.8
+Wales,2011,Women,129,8.3,6.9,9.7
+Wales,2012,All,404,13.5,12.1,14.8
+Wales,2012,Men,255,17.6,15.4,19.7
+Wales,2012,Women,149,9.7,8.1,11.2
+Wales,2013,All,386,12.7,11.5,14
+Wales,2013,Men,253,17,14.9,19.2
+Wales,2013,Women,133,8.6,7.2,10.1
+Wales,2014,All,351,11.5,10.3,12.8
+Wales,2014,Men,230,15.5,13.5,17.5
+Wales,2014,Women,121,7.7,6.3,9.1
+Wales,2015,All,361,11.9,10.7,13.2
+Wales,2015,Men,229,15.5,13.5,17.5
+Wales,2015,Women,132,8.5,7.1,10
+Wales,2016,All,388,12.8,11.5,14.1
+Wales,2016,Men,258,17.4,15.3,19.6
+Wales,2016,Women,130,8.4,6.9,9.8
+Wales,2017,All,419,13.6,12.3,14.9
+Wales,2017,Men,271,18.1,15.9,20.2
+Wales,2017,Women,148,9.3,7.8,10.8
+Wales,2018,All,406,13.2,11.9,14.5
+Wales,2018,Men,266,17.8,15.7,20
+Wales,2018,Women,140,8.8,7.3,10.3
+Wales,2019,All,368,11.9,10.7,13.1
+Wales,2019,Men,229,15.2,13.2,17.2
+Wales,2019,Women,139,8.7,7.3,10.2
+Wales,2020,All,438,14,12.7,15.3
+Wales,2020,Men,294,19.3,17.1,21.5
+Wales,2020,Women,144,9.1,7.6,10.6
+Wales,2021,All,472,15.1,13.7,16.5
+Wales,2021,Men,325,21.3,19,23.6
+Wales,2021,Women,147,9.3,7.8,10.8
+Wales,2022,All,486,15.4,14,16.8
+Wales,2022,Men,304,19.7,17.5,22
+Wales,2022,Women,182,11.3,9.7,13
+Wales,2023,All,562,17.7,16.2,19.2
+Wales,2023,Men,364,23.5,21.1,25.9
+Wales,2023,Women,198,12.2,10.5,13.9
+Wales,2024,All,538,16.8,15.4,18.2
+Wales,2024,Men,352,22.9,20.5,25.3
+Wales,2024,Women,186,11.1,9.5,12.7
+Scotland,2001,All,1228,26.1,24.6,27.6
+Scotland,2001,Men,869,39,36.4,41.7
+Scotland,2001,Women,359,14.5,13,16
+Scotland,2002,All,1334,28.1,26.6,29.6
+Scotland,2002,Men,934,41.5,38.8,44.2
+Scotland,2002,Women,400,16.1,14.5,17.7
+Scotland,2003,All,1354,28.3,26.8,29.9
+Scotland,2003,Men,957,42.6,39.9,45.4
+Scotland,2003,Women,397,15.8,14.3,17.4
+Scotland,2004,All,1331,27.3,25.8,28.8
+Scotland,2004,Men,945,40.9,38.3,43.5
+Scotland,2004,Women,386,15.2,13.6,16.7
+Scotland,2005,All,1354,27.6,26.1,29.1
+Scotland,2005,Men,923,39.7,37.1,42.3
+Scotland,2005,Women,431,16.8,15.2,18.3
+Scotland,2006,All,1417,28.5,27,29.9
+Scotland,2006,Men,979,41.2,38.6,43.8
+Scotland,2006,Women,438,16.9,15.3,18.5
+Scotland,2007,All,1282,25.5,24.1,26.9
+Scotland,2007,Men,904,37.6,35.2,40.1
+Scotland,2007,Women,378,14.5,13,15.9
+Scotland,2008,All,1316,25.9,24.5,27.3
+Scotland,2008,Men,916,37.8,35.3,40.3
+Scotland,2008,Women,400,15.2,13.7,16.6
+Scotland,2009,All,1180,23,21.7,24.3
+Scotland,2009,Men,786,32,29.8,34.3
+Scotland,2009,Women,394,14.8,13.3,16.3
+Scotland,2010,All,1183,22.8,21.5,24.1
+Scotland,2010,Men,828,33.4,31.1,35.7
+Scotland,2010,Women,355,13.2,11.8,14.6
+Scotland,2011,All,1135,21.9,20.6,23.2
+Scotland,2011,Men,759,30.8,28.5,33
+Scotland,2011,Women,376,13.9,12.5,15.3
+Scotland,2012,All,968,18.4,17.3,19.6
+Scotland,2012,Men,670,26.7,24.6,28.7
+Scotland,2012,Women,298,10.9,9.7,12.2
+Scotland,2013,All,1002,19,17.8,20.1
+Scotland,2013,Men,694,27.6,25.5,29.7
+Scotland,2013,Women,308,11.2,10,12.5
+Scotland,2014,All,1036,19.5,18.3,20.7
+Scotland,2014,Men,712,28.1,26,30.1
+Scotland,2014,Women,324,11.7,10.4,13
+Scotland,2015,All,1045,19.5,18.3,20.6
+Scotland,2015,Men,711,27.7,25.7,29.8
+Scotland,2015,Women,334,12,10.7,13.3
+Scotland,2016,All,1139,21.1,19.8,22.3
+Scotland,2016,Men,797,30.9,28.8,33.1
+Scotland,2016,Women,342,12.1,10.8,13.4
+Scotland,2017,All,1120,20.5,19.3,21.7
+Scotland,2017,Men,789,30.3,28.2,32.5
+Scotland,2017,Women,331,11.6,10.4,12.9
+Scotland,2018,All,1136,20.8,19.6,22
+Scotland,2018,Men,762,29.4,27.3,31.5
+Scotland,2018,Women,374,13.1,11.8,14.5
+Scotland,2019,All,1020,18.5,17.4,19.7
+Scotland,2019,Men,659,25.1,23.2,27
+Scotland,2019,Women,361,12.6,11.3,13.9
+Scotland,2020,All,1190,21.5,20.3,22.7
+Scotland,2020,Men,826,31.3,29.2,33.5
+Scotland,2020,Women,364,12.7,11.4,14
+Scotland,2021,All,1245,22.3,21.1,23.6
+Scotland,2021,Men,836,31.4,29.3,33.5
+Scotland,2021,Women,409,14.1,12.7,15.5
+Scotland,2022,All,1276,22.6,21.4,23.9
+Scotland,2022,Men,836,30.9,28.8,33
+Scotland,2022,Women,440,15.1,13.7,16.5
+Scotland,2023,All,1277,22.6,21.3,23.8
+Scotland,2023,Men,861,31.8,29.7,33.9
+Scotland,2023,Women,416,14.1,12.7,15.5
+Scotland,2024,All,1185,20.9,19.7,22.1
+Scotland,2024,Men,801,29.6,27.6,31.7
+Scotland,2024,Women,384,13.1,11.8,14.5
+Northern Ireland,2001,All,178,12.4,10.6,14.3
+Northern Ireland,2001,Men,117,17,13.9,20.1
+Northern Ireland,2001,Women,61,8.2,6.3,10.5
+Northern Ireland,2002,All,194,13.5,11.6,15.5
+Northern Ireland,2002,Men,141,20.5,16.9,24.1
+Northern Ireland,2002,Women,53,7.4,5.5,9.7
+Northern Ireland,2003,All,175,12.1,10.3,14
+Northern Ireland,2003,Men,112,16.2,13.2,19.2
+Northern Ireland,2003,Women,63,8.4,6.4,10.7
+Northern Ireland,2004,All,204,13.5,11.7,15.4
+Northern Ireland,2004,Men,142,19.3,16.1,22.5
+Northern Ireland,2004,Women,62,8.1,6.2,10.4
+Northern Ireland,2005,All,217,14.2,12.3,16.1
+Northern Ireland,2005,Men,155,20.7,17.4,24.1
+Northern Ireland,2005,Women,62,8,6.1,10.2
+Northern Ireland,2006,All,210,13.6,11.8,15.5
+Northern Ireland,2006,Men,153,20.6,17.3,23.9
+Northern Ireland,2006,Women,57,7.2,5.4,9.3
+Northern Ireland,2007,All,238,15,13.1,16.9
+Northern Ireland,2007,Men,165,21.5,18.1,24.8
+Northern Ireland,2007,Women,73,8.9,6.9,11.1
+Northern Ireland,2008,All,243,15.6,13.6,17.5
+Northern Ireland,2008,Men,165,21.9,18.5,25.3
+Northern Ireland,2008,Women,78,9.7,7.7,12.1
+Northern Ireland,2009,All,249,15.5,13.5,17.4
+Northern Ireland,2009,Men,165,21.2,17.9,24.4
+Northern Ireland,2009,Women,84,10.2,8.1,12.6
+Northern Ireland,2010,All,260,16,14,18
+Northern Ireland,2010,Men,175,22.1,18.8,25.5
+Northern Ireland,2010,Women,85,10.1,8.1,12.6
+Northern Ireland,2011,All,228,13.9,12.1,15.7
+Northern Ireland,2011,Men,161,20.3,17.2,23.5
+Northern Ireland,2011,Women,67,7.8,6.1,10
+Northern Ireland,2012,All,244,14.6,12.8,16.5
+Northern Ireland,2012,Men,159,19.7,16.6,22.8
+Northern Ireland,2012,Women,85,9.9,7.9,12.3
+Northern Ireland,2013,All,206,12.2,10.5,13.9
+Northern Ireland,2013,Men,151,18.2,15.3,21.1
+Northern Ireland,2013,Women,55,6.4,4.8,8.4
+Northern Ireland,2014,All,219,12.9,11.2,14.6
+Northern Ireland,2014,Men,155,18.6,15.7,21.6
+Northern Ireland,2014,Women,64,7.3,5.6,9.4
+Northern Ireland,2015,All,282,16.3,14.4,18.2
+Northern Ireland,2015,Men,185,21.9,18.7,25.1
+Northern Ireland,2015,Women,97,11,8.9,13.4
+Northern Ireland,2016,All,289,16.7,14.7,18.6
+Northern Ireland,2016,Men,184,22,18.8,25.2
+Northern Ireland,2016,Women,105,11.8,9.5,14
+Northern Ireland,2017,All,303,17.2,15.3,19.2
+Northern Ireland,2017,Men,212,24.7,21.4,28.1
+Northern Ireland,2017,Women,91,10.1,8.2,12.5
+Northern Ireland,2018,All,284,15.9,14,17.7
+Northern Ireland,2018,Men,196,22.5,19.3,25.7
+Northern Ireland,2018,Women,88,9.6,7.7,11.8
+Northern Ireland,2019,All,336,18.7,16.7,20.7
+Northern Ireland,2019,Men,210,23.9,20.7,27.2
+Northern Ireland,2019,Women,126,13.6,11.2,16
+Northern Ireland,2020,All,351,19.4,17.4,21.5
+Northern Ireland,2020,Men,233,26.5,23.1,30
+Northern Ireland,2020,Women,118,12.8,10.5,15.1
+Northern Ireland,2021,All,351,19.2,17.2,21.2
+Northern Ireland,2021,Men,226,25.4,22.1,28.7
+Northern Ireland,2021,Women,125,13.4,11,15.7
+Northern Ireland,2022,All,356,19.5,17.4,21.5
+Northern Ireland,2022,Men,232,26.1,22.8,29.5
+Northern Ireland,2022,Women,124,13.2,10.9,15.5
+Northern Ireland,2023,All,341,18.5,16.5,20.4
+Northern Ireland,2023,Men,223,24.7,21.4,27.9
+Northern Ireland,2023,Women,118,12.5,10.2,14.8
+Northern Ireland,2024,All,397,21.4,19.2,23.5
+Northern Ireland,2024,Men,256,28.1,24.6,31.5
+Northern Ireland,2024,Women,141,14.9,12.5,17.4
