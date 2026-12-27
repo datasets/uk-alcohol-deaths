@@ -21,6 +21,7 @@ Alcohol killed 9,800 people in the UK in 2024, or 27 a day. That is the first fa
 - **Compare places by rate, not by number.** Rates allow for population and age. The age table is the exception: its rates are for each age group alone.
 - **Years are when a death was registered,** which can be months after it happened.
 - **Poorest and richest mean most and least deprived.** The official score covers jobs, health, housing and more as well as income. The areas were ranked afresh for 2024.
+- **The UK rate for 2022 (16.6) looks too high:** the four nations' own rates point to about 15.4. We left it as published.
 - **The four nations add up to slightly less than the UK,** by about 15 deaths a year.
 
 ## Source and licence
